@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practical home improvement advice, honest product comparisons and simple maintenance guides for UK homes.">
+<title>The Sensible Home Edit | Better buys. Smarter homes.</title>
+<style>
+:root{--forest:#263b35;--sage:#dce5dc;--cream:#f7f5ef;--ink:#202824;--muted:#65716a;--line:#e4e5df;--gold:#c89d5c}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:850;letter-spacing:.06em;font-size:15px;text-decoration:none;color:var(--forest)}
+.brand small{display:block;font-size:9px;letter-spacing:.22em;font-weight:600;color:var(--muted)}
+nav{display:flex;gap:24px;font-size:14px}nav a{text-decoration:none;color:var(--muted)}
+.hero{background:var(--forest);color:white;padding:86px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:#d9c29d;font-weight:700}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.03;letter-spacing:-.045em;margin:18px 0}
+.hero p{color:#e2e8e2;max-width:560px;font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 20px;border-radius:4px;text-decoration:none;font-weight:700;font-size:14px}
+.primary{background:#e7d8bd;color:#263b35}.secondary{border:1px solid #83938b;color:white}
+.hero-art{min-height:340px;border-radius:8px;background:linear-gradient(145deg,#d9dfd4,#b8c6b8);position:relative;overflow:hidden;color:var(--forest);padding:28px;display:flex;align-items:end}
+.hero-art:before{content:"";position:absolute;width:250px;height:250px;border-radius:50%;background:#f5f0e5;right:-28px;top:-40px;opacity:.9}
+.hero-art:after{content:"";position:absolute;width:190px;height:260px;background:#718a79;right:62px;bottom:-85px;border-radius:100px 100px 12px 12px;transform:rotate(12deg)}
+.art-label{position:relative;z-index:1;background:#f7f5efdd;padding:14px 16px;border-radius:4px;font-size:12px;letter-spacing:.12em;font-weight:800}
+section{padding:72px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.12;letter-spacing:-.035em;margin:8px 0}
+.sub{color:var(--muted);max-width:580px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.card-art{height:165px;background:linear-gradient(135deg,#e2e8df,#c5d1c7);display:flex;align-items:center;justify-content:center;color:var(--forest);font-size:40px}
+.card:nth-child(2) .card-art{background:linear-gradient(135deg,#eee5d7,#d8c7ad)}
+.card:nth-child(3) .card-art{background:linear-gradient(135deg,#e4e7e9,#c5d0d2)}
+.card-body{padding:22px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#78867c;font-weight:800}
+.card h3{font-size:20px;line-height:1.25;margin:9px 0}.card p{font-size:14px;color:var(--muted);margin:0 0 15px}
+.text-link{font-size:13px;font-weight:800;text-decoration:none;color:var(--forest);border-bottom:1px solid var(--gold);padding-bottom:3px}
+.split{background:var(--sage)}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.checks{list-style:none;padding:0;margin:20px 0}.checks li{padding:9px 0;border-bottom:1px solid #cbd6cc}
+.checks li:before{content:"✓";font-weight:900;color:#4d715b;margin-right:12px}
+.note{font-size:12px;color:var(--muted);background:#fff;padding:20px;border-left:3px solid var(--gold)}
+.signup{background:#e9e3d7;padding:34px;border-radius:7px}
+.signup form{display:flex;gap:8px;margin-top:16px}.signup input{min-width:0;flex:1;padding:13px;border:1px solid #c9c7bd;border-radius:3px;font:inherit}
+.signup button{border:0;background:var(--forest);color:white;padding:0 18px;border-radius:3px;font-weight:700}
+footer{background:#1d2e29;color:#dce5dc;padding:38px 0;font-size:13px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#e7d8bd}.disclosure{max-width:680px;color:#b9c7bf;font-size:11px;margin-top:18px}
+@media(max-width:760px){.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:14px 0}nav{width:100%;justify-content:space-between;gap:10px;font-size:12px}.hero{padding:60px 0}.hero-grid,.split-grid{grid-template-columns:1fr;gap:30px}.hero-art{min-height:230px}.cards{grid-template-columns:1fr}.section-head{display:block}.section-head .sub{margin-top:10px}.signup form{flex-direction:column}.signup button{padding:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">THE SENSIBLE HOME EDIT<small>BETTER BUYS. SMARTER HOMES.</small></a>
+<nav><a href="#guides">Buying guides</a><a href="#home">Home & DIY</a><a href="#about">Our approach</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">A practical guide for UK homes</div>
+<h1>Make your home work harder.</h1>
+<p>Clear advice, sensible product picks and straightforward DIY guidance — helping you spend wisely and get more from the place you call home.</p>
+<div class="actions"><a class="btn primary" href="#guides">Explore our guides</a><a class="btn secondary" href="#about">How we choose</a></div></div>
+<div class="hero-art"><div class="art-label">PRACTICAL IDEAS.<br>THOUGHTFUL BUYING.</div></div>
+</div></section>
+<section id="guides"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow" style="color:#718174">START HERE</div><h2>Useful advice, without the fuss.</h2></div><p class="sub">We focus on everyday home decisions: what is worth buying, what you can fix yourself, and where a little planning can save money.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art">⌂</div><div class="card-body"><div class="tag">Buying guides</div><h3>Choose tools that earn their place</h3><p>Understand the features that matter before spending money on DIY essentials.</p><a class="text-link" href="#coming-soon">Guides coming soon</a></div></article>
+<article class="card"><div class="card-art">✳</div><div class="card-body"><div class="tag">Home & DIY</div><h3>Small fixes, smarter decisions</h3><p>Practical explainers for common household jobs, repairs and maintenance.</p><a class="text-link" href="#coming-soon">Guides coming soon</a></div></article>
+<article class="card"><div class="card-art">▤</div><div class="card-body"><div class="tag">Free resources</div><h3>Keep on top of home maintenance</h3><p>A simple seasonal checklist to help you plan jobs before they become expensive surprises.</p><a class="text-link" href="#resource">Get the checklist</a></div></article>
+</div></div></section>
+<section class="split" id="about"><div class="wrap split-grid">
+<div><div class="eyebrow" style="color:#718174">OUR PROMISE</div><h2>Useful first. Sales second.</h2><p class="sub">We want to make home decisions easier, not add to the noise. Our guides will explain who a product suits, what to check, and when a cheaper option may be enough.</p>
+<ul class="checks"><li>Plain-English explanations</li><li>Clear pros, cons and trade-offs</li><li>UK-focused products and prices</li><li>Affiliate relationships disclosed clearly</li></ul></div>
+<div class="signup" id="resource"><div class="tag">FREE DOWNLOAD — COMING SOON</div><h2>Home maintenance planner</h2><p class="sub">A practical checklist for seasonal jobs, routine checks and the little tasks that are easy to forget.</p><p><strong>We're preparing the first edition.</strong> The download and email updates will be added after launch setup.</p><span class="btn primary">Checklist in development</span></div>
+</div></section>
+<section id="coming-soon"><div class="wrap"><div class="note"><strong>Launch note:</strong> This is our first design draft. Product recommendations, prices and affiliate links will only be added after individual products and retailer terms have been checked. No endorsements or test results are implied yet.</div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><strong>THE SENSIBLE HOME EDIT</strong><span>Independent-minded guidance for everyday UK homes.</span><span><a href="#about">About</a> · Contact details to be added</span></div>
+<p class="disclosure">Some future articles may contain affiliate links. If you buy through these links, we may earn a commission at no extra cost to you. Any such relationship will be clearly identified. We aim to keep recommendations useful, transparent and based on stated criteria.</p>
+</div></footer>
+</body></html>
